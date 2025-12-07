@@ -447,3 +447,14 @@ C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\UserPortalValdiationsDBConte
 C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\UserPortalValdiationsDBContext\obj\Debug\net8.0\UserPortalValdiationsDBContext.pdb
 C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\UserPortalValdiationsDBContext\obj\Debug\net8.0\UserPortalValdiationsDBContext.genruntimeconfig.cache
 C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\UserPortalValdiationsDBContext\obj\Debug\net8.0\ref\UserPortalValdiationsDBContext.dll
+C:\Users\DELL\source\repos\UserPortalValidationsDBContext\UserPortalValdiationsDBContext\obj\Debug\net8.0\UserPortalValdiationsDBContext.csproj.AssemblyReference.cache
+C:\Users\DELL\source\repos\UserPortalValidationsDBContext\UserPortalValdiationsDBContext\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\DELL\source\repos\UserPortalValidationsDBContext\UserPortalValdiationsDBContext\obj\Debug\net8.0\UserPortalValdiationsDBContext.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\source\repos\UserPortalValidationsDBContext\UserPortalValdiationsDBContext\obj\Debug\net8.0\UserPortalValdiationsDBContext.AssemblyInfoInputs.cache
+C:\Users\DELL\source\repos\UserPortalValidationsDBContext\UserPortalValdiationsDBContext\obj\Debug\net8.0\UserPortalValdiationsDBContext.AssemblyInfo.cs
+C:\Users\DELL\source\repos\UserPortalValidationsDBContext\UserPortalValdiationsDBContext\obj\Debug\net8.0\UserPortalValdiationsDBContext.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\UserPortalValidationsDBContext\UserPortalValdiationsDBContext\obj\Debug\net8.0\UserPortalValdiationsDBContext.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\DELL\source\repos\UserPortalValidationsDBContext\UserPortalValdiationsDBContext\obj\Debug\net8.0\UserPortalValdiationsDBContext.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\DELL\source\repos\UserPortalValidationsDBContext\UserPortalValdiationsDBContext\obj\Debug\net8.0\UserPortalValdiationsDBContext.RazorAssemblyInfo.cache
+C:\Users\DELL\source\repos\UserPortalValidationsDBContext\UserPortalValdiationsDBContext\obj\Debug\net8.0\UserPortalValdiationsDBContext.RazorAssemblyInfo.cs
+C:\Users\DELL\source\repos\UserPortalValidationsDBContext\UserPortalValdiationsDBContext\obj\Debug\net8.0\UserPortalValdiationsDBContext.sourcelink.json

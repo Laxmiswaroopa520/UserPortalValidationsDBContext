@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.14.36414.22
+# Visual Studio Version 18
+VisualStudioVersion = 18.3.11222.16 d18.3
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IntroExampleMVC", "IntroExampleMVC\IntroExampleMVC.csproj", "{1AF7B951-4D7E-4F89-99B4-027B51689D31}"
 EndProject
@@ -24,6 +24,8 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoginFormMvcBindingDemo", "LoginFormMvcBindingDemo\LoginFormMvcBindingDemo.csproj", "{025AA607-CA97-4BDE-A8D0-05ADA104673B}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UserPortalValdiationsDBContext", "UserPortalValdiationsDBContext\UserPortalValdiationsDBContext.csproj", "{32F2171A-5B4E-400E-AD04-4D9A7C06DECC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RealEmailSendingDemo", "RealEmailSendingDemo\RealEmailSendingDemo.csproj", "{AE5A4F9E-3CDE-442B-B809-2FDA82D15572}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -75,6 +77,10 @@ Global
 		{32F2171A-5B4E-400E-AD04-4D9A7C06DECC}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{32F2171A-5B4E-400E-AD04-4D9A7C06DECC}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{32F2171A-5B4E-400E-AD04-4D9A7C06DECC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AE5A4F9E-3CDE-442B-B809-2FDA82D15572}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AE5A4F9E-3CDE-442B-B809-2FDA82D15572}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AE5A4F9E-3CDE-442B-B809-2FDA82D15572}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AE5A4F9E-3CDE-442B-B809-2FDA82D15572}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

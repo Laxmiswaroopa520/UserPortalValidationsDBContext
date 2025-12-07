@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("UserPortalValdiationsDBContext")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+38455c8de79360dbcb904fad3fa1ab3ce23edd24")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6d85ab7b0112a14b7f2f0c7c892f67c5944b2cf9")]
 [assembly: System.Reflection.AssemblyProductAttribute("UserPortalValdiationsDBContext")]
 [assembly: System.Reflection.AssemblyTitleAttribute("UserPortalValdiationsDBContext")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

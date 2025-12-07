@@ -5,22 +5,25 @@ namespace UserPortalValdiationsDBContext.ViewModels
 {
     public class RegisterViewModel
     {
+        
         [Required]
-        [NotAdminUsername]
+        [NotAdminUsername(ErrorMessage = "Admin username not allowed.")]
         public string Username { get; set; }
 
         [Required]
-        [EmailAddress]
+       [ValidEmail]
         public string Email { get; set; }
 
         [Required]
+        [StrongPassword]
+        [NoSequentialDigits]                // prevent users from using easily guessable sequences like "1234", "4567", or "7890"
         public string Password { get; set; }
 
         [MinAge(18)]
         public int Age { get; set; }
 
         [PhoneNumber]
-        [NoSequentialDigits]
+
         public string Phone { get; set; }
     }
 }
